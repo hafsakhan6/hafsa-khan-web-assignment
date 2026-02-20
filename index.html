@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PAF-IAST | Pak-Austria Fachhochschule</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     TOP UTILITY BAR
+═══════════════════════════════════════ -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-left">
+      <a href="#"><i class="fas fa-calendar-alt"></i> Events</a>
+      <a href="#"><i class="fas fa-globe"></i> Portals</a>
+      <a href="#"><i class="fas fa-plane"></i> International</a>
+      <a href="#"><i class="fas fa-industry"></i> Technology Park</a>
+      <a href="#"><i class="fas fa-file-alt"></i> Tenders</a>
+      <a href="#"><i class="fas fa-download"></i> Downloads</a>
+      <a href="#"><i class="fas fa-briefcase"></i> Careers</a>
+    </div>
+    <div class="topbar-right">
+      <a href="#contact" class="topbar-apply">Apply Now <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     MAIN HEADER / NAVIGATION
+═══════════════════════════════════════ -->
+<header class="header" id="header">
+  <div class="header-inner">
+    <!-- Logo -->
+    <div class="logo-block">
+      <div class="logo-img-wrap">
+        <img src="images/logo.png" alt="PAF-IAST Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+        <div class="logo-fallback" style="display:none">
+          <span>P</span>
+        </div>
+      </div>
+      <div class="logo-text">
+        <span class="logo-title">PAK-AUSTRIA FACHHOCHSCHULE:</span>
+        <span class="logo-sub">INSTITUTE OF APPLIED SCIENCES AND TECHNOLOGY</span>
+        <span class="logo-tagline">Skilling Pakistan</span>
+      </div>
+    </div>
+
+    <!-- Nav Links -->
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="nav-item active">Home</a>
+      <a href="#about" class="nav-item">About</a>
+      <a href="#study" class="nav-item">Study</a>
+      <a href="#admissions" class="nav-item">Admissions</a>
+      <a href="#research" class="nav-item">Research Centers</a>
+      <a href="#contact" class="nav-item">Contact Us</a>
+    </nav>
+
+    <!-- Hamburger -->
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════
+     HERO SLIDER SECTION
+═══════════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="slides-wrapper" id="slidesWrapper">
+
+    <!-- Slide 1 -->
+    <div class="slide active">
+      <div class="slide-bg">
+        <img src="images/hero1.jpg" alt="Campus" onerror="this.style.display='none'"/>
+        <div class="slide-overlay"></div>
+      </div>
+      <div class="slide-content">
+        <div class="slide-badge">Spring 2026</div>
+        <h1 class="slide-title">Admissions Open<br><span>Spring 2026</span></h1>
+        <div class="slide-pills">
+          <span class="pill pill-dark">Undergraduate</span>
+          <span class="pill-amp">&amp;</span>
+          <span class="pill pill-dark">Graduate Programs</span>
+        </div>
+        <a href="#admissions" class="slide-cta">APPLY NOW <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+      <div class="slide-bg">
+        <img src="images/hero2.jpg" alt="Research" onerror="this.style.display='none'"/>
+        
+      </div>
+      <div class="slide-content">
+        <div class="slide-badge">World Class</div>
+        <h1 class="slide-title">Research &amp;<br><span>Innovation Hub</span></h1>
+        <div class="slide-pills">
+          <span class="pill pill-dark">Pakistan–Austria Partnership</span>
+        </div>
+        <a href="#research" class="slide-cta">EXPLORE RESEARCH <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+      <div class="slide-bg">
+        <img src="images/hero3.jpg" alt="Students" onerror="this.style.display='none'"/>
+        <div class="slide-overlay" style="background: linear-gradient(120deg,rgba(160,10,10,.65) 40%,rgba(0,0,0,.2))"></div>
+      </div>
+      <div class="slide-content">
+        <div class="slide-badge">Industry Ready</div>
+        <h1 class="slide-title">Skilling<br><span>Pakistan's Future</span></h1>
+        <div class="slide-pills">
+          <span class="pill pill-dark">Technology Park</span>
+          <span class="pill-amp">&amp;</span>
+          <span class="pill pill-dark">Incubation Center</span>
+        </div>
+        <a href="#study" class="slide-cta">EXPLORE PROGRAMS <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slider Controls -->
+  <button class="slider-btn slider-prev" id="sliderPrev"><i class="fas fa-chevron-left"></i></button>
+  <button class="slider-btn slider-next" id="sliderNext"><i class="fas fa-chevron-right"></i></button>
+  <div class="slider-dots" id="sliderDots">
+    <button class="dot active"></button>
+    <button class="dot"></button>
+    <button class="dot"></button>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     STATS TICKER
+═══════════════════════════════════════ -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-block">
+      <i class="fas fa-user-graduate"></i>
+      <div><strong id="cnt-students">4350</strong><span>Students Enrolled</span></div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-block">
+      <i class="fas fa-chalkboard-teacher"></i>
+      <div><strong id="cnt-faculty">250</strong><span>Faculty Members</span></div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-block">
+      <i class="fas fa-book-open"></i>
+      <div><strong id="cnt-programs">48</strong><span>Degree Programs</span></div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-block">
+      <i class="fas fa-globe-europe"></i>
+      <div><strong id="cnt-partners">30</strong><span>Int'l Partners</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     ABOUT SECTION
+═══════════════════════════════════════ -->
+<section class="section about-section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-col">
+        <div class="img-frame">
+          <img src="images/about.jpg" alt="About PAF-IAST" onerror="this.style.background='linear-gradient(135deg,#1a3a6e,#0d2240)'; this.style.display='flex'; this.alt=''"/>
+          <div class="img-placeholder-label"></div>
+        </div>
+        <div class="about-badge-box">
+          <span class="badge-year">EST. 2002</span>
+          <span class="badge-label">Pakistan–Austria Partnership</span>
+        </div>
+      </div>
+      <div class="about-text-col">
+        <div class="section-eyebrow">Who We Are</div>
+        <h2 class="section-heading">About PAF-IAST</h2>
+        <div class="section-rule"></div>
+        <p>PAK-AUSTRIA Fachhochschule: Institute of Applied Sciences and Technology (PAF-IAST) is a higher education institution established in collaboration between Pakistan and Austria. It is located in PAF Complex, E-9, Islamabad.</p>
+        <p>PAF-IAST follows the Austrian Fachhochschule model of applied sciences education which is characterized by its practice-oriented, industry-integrated teaching methodology focused on real-world problem solving.</p>
+        <div class="about-highlights">
+          <div class="highlight-item"><i class="fas fa-check-circle"></i> HEC Recognized University</div>
+          <div class="highlight-item"><i class="fas fa-check-circle"></i> Austrian Academic Partnership</div>
+          <div class="highlight-item"><i class="fas fa-check-circle"></i> Applied Sciences Model</div>
+          <div class="highlight-item"><i class="fas fa-check-circle"></i> State-of-the-Art Campus</div>
+          <div class="highlight-item"><i class="fas fa-check-circle"></i> Industry-Integrated Curriculum</div>
+          <div class="highlight-item"><i class="fas fa-check-circle"></i> Technology Park on Campus</div>
+        </div>
+        <a href="#study" class="btn-primary-solid">Our Programs <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     STUDY / PROGRAMS SECTION
+═══════════════════════════════════════ -->
+<section class="section programs-section" id="study">
+  <div class="container">
+    <div class="section-header-center">
+      <div class="section-eyebrow">Academic Excellence</div>
+      <h2 class="section-heading">Our Programs</h2>
+      <div class="section-rule centered"></div>
+      <p class="section-intro">Choose from industry-integrated undergraduate and graduate programs across engineering, business, and applied sciences.</p>
+    </div>
+
+    <div class="program-tabs-row">
+      <button class="ptab active" data-target="ug">Undergraduate</button>
+      <button class="ptab" data-target="pg">Postgraduate</button>
+      <button class="ptab" data-target="dp">Diploma</button>
+    </div>
+
+    <div class="program-panel active" id="ug">
+      <div class="prog-grid">
+        <div class="prog-card">
+          <div class="prog-img"><img src="images/lab.jpg" alt="Computer Science" onerror="this.parentElement.style.background='linear-gradient(135deg,#0d47a1,#1565c0)'"/><div class="prog-img-label"></div></div>
+          <div class="prog-body">
+            <span class="prog-tag">BS · 4 Years</span>
+            <h3>Computer Science</h3>
+            <p>AI, Machine Learning, Software Engineering, Cyber Security &amp; Data Science</p>
+          </div>
+        </div>
+        <div class="prog-card">
+          <div class="prog-img"><img src="images/electrical.jpg" alt="" onerror="this.parentElement.style.background='linear-gradient(135deg,#4a148c,#6a1b9a)'"/><div class="prog-img-label"></div></div>
+          <div class="prog-body">
+            <span class="prog-tag">BE · 4 Years</span>
+            <h3>Electrical Engineering</h3>
+            <p>Power Systems, Electronics, Telecommunications &amp; Control Systems</p>
+          </div>
+        </div>
+        <div class="prog-card">
+          <div class="prog-img"><img src="images/research-energy.jpg" alt="Mechanical Engineering" onerror="this.parentElement.style.background='linear-gradient(135deg,#b71c1c,#c62828)'"/><div class="prog-img-label"></div></div>
+          <div class="prog-body">
+            <span class="prog-tag">BE · 4 Years</span>
+            <h3>Mechanical Engineering</h3>
+            <p>Thermodynamics, Manufacturing, Automotive &amp; Industrial Systems</p>
+          </div>
+        </div>
+        <div class="prog-card">
+          <div class="prog-img"><img src="images/Business Administration.jpg" alt="Business Administration" onerror="this.parentElement.style.background='linear-gradient(135deg,#1b5e20,#2e7d32)'"/><div class="prog-img-label"></div></div>
+          <div class="prog-body">
+            <span class="prog-tag">BBA · 4 Years</span>
+            <h3>Business Administration</h3>
+            <p>Finance, Marketing, Human Resource &amp; Supply Chain Management</p>
+          </div>
+        </div>
+        <div class="prog-card">
+          <div class="prog-img"><img src="images/Civil Engineering.jpg" alt="Civil Engineering" onerror="this.parentElement.style.background='linear-gradient(135deg,#e65100,#ef6c00)'"/><div class="prog-img-label"></div></div>
+          <div class="prog-body">
+            <span class="prog-tag">BE · 4 Years</span>
+            <h3>Civil Engineering</h3>
+            <p>Structural Design, Construction Management &amp; Urban Planning</p>
+          </div>
+        </div>
+        <div class="prog-card">
+          <div class="prog-img"><img src="images/telecom.jpg" alt="Telecom" onerror="this.parentElement.style.background='linear-gradient(135deg,#006064,#00838f)'"/><div class="prog-img-label"></div></div>
+          <div class="prog-body">
+            <span class="prog-tag">BE · 4 Years</span>
+            <h3>Telecommunication Eng.</h3>
+            <p>5G Networks, IoT, Wireless Communications &amp; Signal Processing</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="program-panel" id="pg">
+      <div class="prog-grid">
+        <div class="prog-card">
+          <div class="prog-img" style="background:linear-gradient(135deg,#0d47a1,#1565c0)"><div class="prog-img-label">MS Computer Science</div></div>
+          <div class="prog-body"><span class="prog-tag">MS · 2 Years</span><h3>Computer Science</h3><p>Advanced AI, Cybersecurity, Cloud Computing &amp; Research</p></div>
+        </div>
+        <div class="prog-card">
+          <div class="prog-img" style="background:linear-gradient(135deg,#4a148c,#6a1b9a)"><div class="prog-img-label">MS Electrical Eng.</div></div>
+          <div class="prog-body"><span class="prog-tag">MS · 2 Years</span><h3>Electrical Engineering</h3><p>Power Electronics, Renewable Energy &amp; Smart Grids</p></div>
+        </div>
+        <div class="prog-card">
+          <div class="prog-img" style="background:linear-gradient(135deg,#1b5e20,#2e7d32)"><div class="prog-img-label">MBA</div></div>
+          <div class="prog-body"><span class="prog-tag">MBA · 2 Years</span><h3>Business Administration</h3><p>Strategic Management, Entrepreneurship &amp; Global Business</p></div>
+        </div>
+        <div class="prog-card">
+          <div class="prog-img" style="background:linear-gradient(135deg,#b71c1c,#c62828)"><div class="prog-img-label">MS Mechanical Eng.</div></div>
+          <div class="prog-body"><span class="prog-tag">MS · 2 Years</span><h3>Mechanical Engineering</h3><p>Advanced Manufacturing, Mechatronics &amp; Robotics Research</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="program-panel" id="dp">
+      <div class="prog-grid">
+        <div class="prog-card">
+          <div class="prog-img" style="background:linear-gradient(135deg,#006064,#00838f)"><div class="prog-img-label">Diploma IT</div></div>
+          <div class="prog-body"><span class="prog-tag">Diploma · 2 Years</span><h3>Information Technology</h3><p>Web Dev, Database, Networking &amp; System Administration</p></div>
+        </div>
+        <div class="prog-card">
+          <div class="prog-img" style="background:linear-gradient(135deg,#e65100,#ef6c00)"><div class="prog-img-label">Diploma Automotive</div></div>
+          <div class="prog-body"><span class="prog-tag">Diploma · 2 Years</span><h3>Automotive Technology</h3><p>Vehicle Maintenance, Engine Systems &amp; EV Technology</p></div>
+        </div>
+        <div class="prog-card">
+          <div class="prog-img" style="background:linear-gradient(135deg,#37474f,#546e7a)"><div class="prog-img-label">Diploma Mechatronics</div></div>
+          <div class="prog-body"><span class="prog-tag">Diploma · 2 Years</span><h3>Mechatronics</h3><p>Mechanical, Electronic &amp; Computer Systems Integration</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     ADMISSIONS SECTION
+═══════════════════════════════════════ -->
+<section class="section admissions-section" id="admissions">
+  <div class="adm-hero-bg">
+    <img src="images/admissions-bg.jpg" alt="" onerror="this.style.display='none'"/>
+    <div class="adm-overlay"></div>
+  </div>
+  <div class="container adm-inner">
+    <div class="adm-header">
+      <div class="section-eyebrow light">Join Us</div>
+      <h2 class="section-heading light">Admissions Open — Spring 2026</h2>
+      <div class="section-rule centered light"></div>
+    </div>
+    <div class="adm-cards-row">
+      <div class="adm-card">
+        <div class="adm-card-icon"><i class="fas fa-graduation-cap"></i></div>
+        <h3>Undergraduate</h3>
+        <ul>
+          <li><i class="fas fa-calendar"></i> Deadline: <strong>March 15, 2026</strong></li>
+          <li><i class="fas fa-file-alt"></i> Intermediate or Equivalent</li>
+          <li><i class="fas fa-pencil-alt"></i> PAF-IAST Entry Test</li>
+          <li><i class="fas fa-star"></i> Merit Scholarships Available</li>
+        </ul>
+        <a href="#contact" class="adm-btn">Apply Now</a>
+      </div>
+      <div class="adm-card featured">
+        <div class="adm-featured-badge">Most Popular</div>
+        <div class="adm-card-icon"><i class="fas fa-university"></i></div>
+        <h3>Graduate (MS/MBA)</h3>
+        <ul>
+          <li><i class="fas fa-calendar"></i> Deadline: <strong>March 20, 2026</strong></li>
+          <li><i class="fas fa-file-alt"></i> Bachelor's Degree (16 years)</li>
+          <li><i class="fas fa-pencil-alt"></i> GAT General (NTS)</li>
+          <li><i class="fas fa-star"></i> Research Assistantships</li>
+        </ul>
+        <a href="#contact" class="adm-btn">Apply Now</a>
+      </div>
+      <div class="adm-card">
+        <div class="adm-card-icon"><i class="fas fa-certificate"></i></div>
+        <h3>Diploma Programs</h3>
+        <ul>
+          <li><i class="fas fa-calendar"></i> Deadline: <strong>March 25, 2026</strong></li>
+          <li><i class="fas fa-file-alt"></i> Matric or Equivalent</li>
+          <li><i class="fas fa-pencil-alt"></i> Written Test &amp; Interview</li>
+          <li><i class="fas fa-star"></i> Industry Certifications</li>
+        </ul>
+        <a href="#contact" class="adm-btn">Apply Now</a>
+      </div>
+    </div>
+
+    <!-- Process Steps -->
+    <div class="adm-process">
+      <div class="process-step"><div class="step-num">01</div><h4>Apply Online</h4><p>Fill application form with required documents</p></div>
+      <div class="process-arrow"><i class="fas fa-long-arrow-alt-right"></i></div>
+      <div class="process-step"><div class="step-num">02</div><h4>Entry Test</h4><p>Appear in written admission test</p></div>
+      <div class="process-arrow"><i class="fas fa-long-arrow-alt-right"></i></div>
+      <div class="process-step"><div class="step-num">03</div><h4>Interview</h4><p>Shortlisted candidates called for interview</p></div>
+      <div class="process-arrow"><i class="fas fa-long-arrow-alt-right"></i></div>
+      <div class="process-step"><div class="step-num">04</div><h4>Enrollment</h4><p>Pay fee and complete registration</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FACILITIES SECTION
+═══════════════════════════════════════ -->
+<section class="section facilities-section" id="facilities">
+  <div class="container">
+    <div class="section-header-center">
+      <div class="section-eyebrow">World-Class Infrastructure</div>
+      <h2 class="section-heading">Campus Facilities</h2>
+      <div class="section-rule centered"></div>
+    </div>
+    <div class="fac-grid">
+      <div class="fac-card">
+        <div class="fac-img">
+          <img src="images/lab.jpg" alt="Laboratories" onerror="this.parentElement.style.background='linear-gradient(160deg,#1a237e 0%,#283593 100%)'"/>
+          <div class="fac-img-label"></div>
+          <div class="fac-overlay"><i class="fas fa-flask"></i></div>
+        </div>
+        <div class="fac-body"><h3>Advanced Labs</h3><p>State-of-the-art engineering and science laboratories</p></div>
+      </div>
+      <div class="fac-card">
+        <div class="fac-img">
+          <img src="images/library.jpeg" alt="Library" onerror="this.parentElement.style.background='linear-gradient(160deg,#1b5e20 0%,#2e7d32 100%)'"/>
+          <div class="fac-img-label"></div>
+          <div class="fac-overlay"><i class="fas fa-book-reader"></i></div>
+        </div>
+        <div class="fac-body"><h3>Digital Library</h3><p>80,000+ books and access to global research databases</p></div>
+      </div>
+      <div class="fac-card">
+        <div class="fac-img">
+          <img src="images/sports.jpg" alt="Sports" onerror="this.parentElement.style.background='linear-gradient(160deg,#b71c1c 0%,#c62828 100%)'"/>
+          <div class="fac-img-label"></div>
+          <div class="fac-overlay"><i class="fas fa-running"></i></div>
+        </div>
+        <div class="fac-body"><h3>Sports Complex</h3><p>Cricket, football, basketball and indoor games facilities</p></div>
+      </div>
+    
+      <div class="fac-card">
+        <div class="fac-img">
+          <img src="images/cafeteria.jpg" alt="Cafeteria" onerror="this.parentElement.style.background='linear-gradient(160deg,#4a148c 0%,#6a1b9a 100%)'"/>
+          <div class="fac-img-label"></div>
+          <div class="fac-overlay"><i class="fas fa-utensils"></i></div>
+        </div>
+        <div class="fac-body"><h3>Cafeteria</h3><p>Hygienic meals and refreshments for students and staff</p></div>
+      </div>
+      <div class="fac-card">
+        <div class="fac-img">
+          <img src="images/transportation.jpg" alt="Transport" onerror="this.parentElement.style.background='linear-gradient(160deg,#006064 0%,#00838f 100%)'"/>
+          <div class="fac-img-label"></div>
+          <div class="fac-overlay"><i class="fas fa-bus"></i></div>
+        </div>
+        <div class="fac-body"><h3>Transport</h3><p>Dedicated bus routes covering all major city areas</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     RESEARCH CENTERS
+═══════════════════════════════════════ -->
+<section class="section research-section" id="research">
+  <div class="container">
+    <div class="section-header-center">
+      <div class="section-eyebrow">Innovation & Discovery</div>
+      <h2 class="section-heading">Research Centers</h2>
+      <div class="section-rule centered"></div>
+      <p class="section-intro">Advancing knowledge through cutting-edge research and industry collaboration</p>
+    </div>
+    <div class="research-grid">
+      <div class="research-card">
+        <div class="rc-img">
+          <img src="images/lab.jpg" alt="AI Lab" onerror="this.parentElement.style.background='linear-gradient(135deg,#0d47a1,#1565c0)'"/>
+          <div class="rc-img-label"></div>
+        </div>
+        <div class="rc-body">
+          <div class="rc-icon ai"><i class="fas fa-robot"></i></div>
+          <h3>AI &amp; Machine Learning</h3>
+          <p>Deep learning, computer vision, NLP and intelligent systems research for national development.</p>
+          <a href="#" class="rc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="research-card">
+        <div class="rc-img">
+          <img src="images/research-energy.jpg" alt="Energy" onerror="this.parentElement.style.background='linear-gradient(135deg,#1b5e20,#2e7d32)'"/>
+          <div class="rc-img-label"></div>
+        </div>
+        <div class="rc-body">
+          <div class="rc-icon energy"><i class="fas fa-solar-panel"></i></div>
+          <h3>Renewable Energy</h3>
+          <p>Solar, wind, and hybrid energy systems research aligned with Pakistan's energy goals.</p>
+          <a href="#" class="rc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="research-card">
+        <div class="rc-img">
+          <img src="images/research-robotics.jpg" alt="Robotics" onerror="this.parentElement.style.background='linear-gradient(135deg,#b71c1c,#c62828)'"/>
+          <div class="rc-img-label"></div>
+        </div>
+        <div class="rc-body">
+          <div class="rc-icon robotics"><i class="fas fa-cogs"></i></div>
+          <h3>Robotics &amp; Automation</h3>
+          <p>Industrial automation, mechatronics, and next-generation robotics solutions.</p>
+          <a href="#" class="rc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     CONTACT SECTION
+═══════════════════════════════════════ -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="section-header-center">
+      <div class="section-eyebrow">Get In Touch</div>
+      <h2 class="section-heading">Contact Us</h2>
+      <div class="section-rule centered"></div>
+    </div>
+    <div class="contact-grid">
+      <!-- Info Panel -->
+      <div class="contact-info-panel">
+        <div class="cip-top">
+          <img src="images/campus-map.jpg" alt="Campus" onerror="this.style.display='none'"/>
+          <div class="cip-map-placeholder">
+            <i class="fas fa-map-marked-alt"></i>
+            <span>PAF Complex, E-9, Islamabad</span>
+          </div>
+        </div>
+        <div class="cip-details">
+          <div class="cip-item"><i class="fas fa-map-marker-alt"></i><div><strong>Address</strong><p>PAF Complex, E-9, Islamabad, Pakistan</p></div></div>
+          <div class="cip-item"><i class="fas fa-phone-alt"></i><div><strong>Phone</strong><p>+92-51-111-723-466</p></div></div>
+          <div class="cip-item"><i class="fas fa-envelope"></i><div><strong>Email</strong><p>info@paf-iast.edu.pk</p></div></div>
+          <div class="cip-item"><i class="fas fa-clock"></i><div><strong>Hours</strong><p>Mon–Fri: 8:00 AM – 4:00 PM</p></div></div>
+        </div>
+        <div class="cip-socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-panel">
+        <h3>Send Us a Message</h3>
+        <div class="form-success" id="formSuccess">
+          <i class="fas fa-check-circle"></i> Your message has been sent! We'll respond within 24 hours.
+        </div>
+        <form id="contactForm" novalidate>
+          <div class="field-row">
+            <div class="field-group" id="fg-firstName">
+              <label for="firstName">First Name <span>*</span></label>
+              <input type="text" id="firstName" placeholder="Muhammad"/>
+              <div class="field-err">Please enter your first name (min. 2 chars)</div>
+            </div>
+            <div class="field-group" id="fg-lastName">
+              <label for="lastName">Last Name <span>*</span></label>
+              <input type="text" id="lastName" placeholder="Ahmed"/>
+              <div class="field-err">Please enter your last name</div>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field-group" id="fg-email">
+              <label for="email">Email Address <span>*</span></label>
+              <input type="email" id="email" placeholder="your@email.com"/>
+              <div class="field-err">Please enter a valid email address</div>
+            </div>
+            <div class="field-group" id="fg-phone">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="+92 300 0000000"/>
+              <div class="field-err">Enter a valid phone number</div>
+            </div>
+          </div>
+          <div class="field-group" id="fg-subject">
+            <label for="subject">Subject <span>*</span></label>
+            <select id="subject">
+              <option value="">— Select Subject —</option>
+              <option>Admissions Inquiry</option>
+              <option>Program Information</option>
+              <option>Research Collaboration</option>
+              <option>Fee Structure</option>
+              <option>Other</option>
+            </select>
+            <div class="field-err">Please select a subject</div>
+          </div>
+          <div class="field-group" id="fg-message">
+            <label for="message">Message <span>*</span></label>
+            <textarea id="message" rows="5" placeholder="Write your message here..."></textarea>
+            <div class="field-err">Message must be at least 10 characters</div>
+          </div>
+          <button type="submit" class="submit-btn" id="submitBtn">
+            <span id="btnText">Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <div class="footer-logo">
+          <img src="images/logo.png" alt="PAF-IAST" class="footer-logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"/>
+          <div class="footer-logo-fallback" style="display:none"><i class="fas fa-graduation-cap"></i></div>
+        </div>
+        <h4>PAK-AUSTRIA FACHHOCHSCHULE</h4>
+        <p>Institute of Applied Sciences and Technology — Skilling Pakistan through excellence in education and research.</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#home"><i class="fas fa-angle-right"></i> Home</a></li>
+          <li><a href="#about"><i class="fas fa-angle-right"></i> About Us</a></li>
+          <li><a href="#study"><i class="fas fa-angle-right"></i> Programs</a></li>
+          <li><a href="#admissions"><i class="fas fa-angle-right"></i> Admissions</a></li>
+          <li><a href="#research"><i class="fas fa-angle-right"></i> Research</a></li>
+          <li><a href="#contact"><i class="fas fa-angle-right"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Useful Links</h5>
+        <ul>
+          <li><a href="#"><i class="fas fa-angle-right"></i> Student Portal</a></li>
+          <li><a href="#"><i class="fas fa-angle-right"></i> Faculty Portal</a></li>
+          <li><a href="#"><i class="fas fa-angle-right"></i> Technology Park</a></li>
+          <li><a href="#"><i class="fas fa-angle-right"></i> HEC Recognition</a></li>
+          <li><a href="#"><i class="fas fa-angle-right"></i> Downloads</a></li>
+          <li><a href="#"><i class="fas fa-angle-right"></i> Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact Info</h5>
+        <div class="footer-contact-items">
+          <div class="fci"><i class="fas fa-map-marker-alt"></i><p>PAF Complex, E-9, Islamabad, Pakistan</p></div>
+          <div class="fci"><i class="fas fa-phone-alt"></i><p>+92-51-111-723-466</p></div>
+          <div class="fci"><i class="fas fa-envelope"></i><p>info@paf-iast.edu.pk</p></div>
+          <div class="fci"><i class="fas fa-clock"></i><p>Mon–Fri: 8:00 AM – 4:00 PM</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; 2026 PAF-IAST — Pak-Austria Fachhochschule. All Rights Reserved.</p>
+      <p>Designed by hafsa</i> for Academic Excellence</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-top" id="backTop" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
